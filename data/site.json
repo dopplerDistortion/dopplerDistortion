@@ -186,7 +186,7 @@
           "title": "Fourteen minutes of text/x-component",
           "summary": "How one test request made Cloudflare serve text/x-component, a Next.js RSC payload, as my /writing page for about 14 minutes, and why my bypass rule lost.",
           "date": "2026-10-03",
-          "size": "07 min"
+          "size": "08 min"
         }
       ]
     },
@@ -344,23 +344,19 @@
     }
   ],
   "training": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 320,
-      "hours": 375,
-      "sets": 5713,
-      "tonnes": 3076,
+      "workouts": 321,
+      "hours": 377,
+      "sets": 5729,
+      "tonnes": 3083,
       "since": "2024-08"
     },
-    "thisYear": 215,
-    "streakWeeks": 2,
-    "last": "2026-11-27",
+    "thisYear": 216,
+    "streakWeeks": 3,
+    "last": "2026-11-30",
     "weeks": [
-      {
-        "start": "2026-06-01",
-        "workouts": 6
-      },
       {
         "start": "2026-06-08",
         "workouts": 5
@@ -460,44 +456,48 @@
       {
         "start": "2026-11-23",
         "workouts": 5
+      },
+      {
+        "start": "2026-11-30",
+        "workouts": 1
       }
     ],
     "focus": [
       {
         "focus": "chest",
-        "thisWeek": 10,
+        "thisWeek": 6,
         "lastWeek": 10
       },
       {
         "focus": "shoulders",
-        "thisWeek": 10,
+        "thisWeek": 4,
         "lastWeek": 10
       },
       {
         "focus": "arms",
-        "thisWeek": 12,
+        "thisWeek": 4,
         "lastWeek": 12
       },
       {
         "focus": "core",
-        "thisWeek": 4,
+        "thisWeek": 2,
         "lastWeek": 4
       },
       {
         "focus": "legs",
-        "thisWeek": 28,
+        "thisWeek": 0,
         "lastWeek": 28
       },
       {
         "focus": "back",
-        "thisWeek": 14,
+        "thisWeek": 0,
         "lastWeek": 14
       }
     ],
     "lifts": [
       {
         "title": "Leg Extension (Machine)",
-        "sessions": 34,
+        "sessions": 32,
         "best": {
           "kg": 57.5,
           "reps": 15
@@ -506,7 +506,7 @@
       },
       {
         "title": "Seated Leg Curl (Machine)",
-        "sessions": 31,
+        "sessions": 28,
         "best": {
           "kg": 77.5,
           "reps": 15
@@ -515,7 +515,7 @@
       },
       {
         "title": "Hip Adduction (Machine)",
-        "sessions": 28,
+        "sessions": 27,
         "best": {
           "kg": 145,
           "reps": 15
