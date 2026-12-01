@@ -344,18 +344,18 @@
     }
   ],
   "training": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 321,
-      "hours": 377,
-      "sets": 5729,
-      "tonnes": 3083,
+      "workouts": 322,
+      "hours": 378,
+      "sets": 5745,
+      "tonnes": 3091,
       "since": "2024-08"
     },
-    "thisYear": 216,
+    "thisYear": 217,
     "streakWeeks": 3,
-    "last": "2026-11-30",
+    "last": "2026-12-01",
     "weeks": [
       {
         "start": "2026-06-08",
@@ -459,7 +459,7 @@
       },
       {
         "start": "2026-11-30",
-        "workouts": 1
+        "workouts": 2
       }
     ],
     "focus": [
@@ -470,12 +470,12 @@
       },
       {
         "focus": "shoulders",
-        "thisWeek": 4,
+        "thisWeek": 6,
         "lastWeek": 10
       },
       {
         "focus": "arms",
-        "thisWeek": 4,
+        "thisWeek": 8,
         "lastWeek": 12
       },
       {
@@ -490,7 +490,7 @@
       },
       {
         "focus": "back",
-        "thisWeek": 0,
+        "thisWeek": 10,
         "lastWeek": 14
       }
     ],
@@ -514,6 +514,24 @@
         "e1rm": 116.5
       },
       {
+        "title": "Seated Cable Row - V Grip (Cable)",
+        "sessions": 28,
+        "best": {
+          "kg": 73,
+          "reps": 12
+        },
+        "e1rm": 102
+      },
+      {
+        "title": "Lat Pulldown (Cable)",
+        "sessions": 28,
+        "best": {
+          "kg": 61,
+          "reps": 15
+        },
+        "e1rm": 91.5
+      },
+      {
         "title": "Hip Adduction (Machine)",
         "sessions": 27,
         "best": {
@@ -521,24 +539,6 @@
           "reps": 15
         },
         "e1rm": 217.5
-      },
-      {
-        "title": "Chest Fly (Machine)",
-        "sessions": 27,
-        "best": {
-          "kg": 70,
-          "reps": 14
-        },
-        "e1rm": 102.5
-      },
-      {
-        "title": "Seated Cable Row - V Grip (Cable)",
-        "sessions": 27,
-        "best": {
-          "kg": 73,
-          "reps": 12
-        },
-        "e1rm": 102
       }
     ]
   }
