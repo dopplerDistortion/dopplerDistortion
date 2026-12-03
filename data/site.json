@@ -344,18 +344,18 @@
     }
   ],
   "training": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-03",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 322,
-      "hours": 378,
-      "sets": 5745,
-      "tonnes": 3091,
+      "workouts": 323,
+      "hours": 379,
+      "sets": 5759,
+      "tonnes": 3106,
       "since": "2024-08"
     },
-    "thisYear": 217,
+    "thisYear": 218,
     "streakWeeks": 3,
-    "last": "2026-12-01",
+    "last": "2026-12-02",
     "weeks": [
       {
         "start": "2026-06-08",
@@ -459,7 +459,7 @@
       },
       {
         "start": "2026-11-30",
-        "workouts": 2
+        "workouts": 3
       }
     ],
     "focus": [
@@ -480,12 +480,12 @@
       },
       {
         "focus": "core",
-        "thisWeek": 2,
+        "thisWeek": 4,
         "lastWeek": 4
       },
       {
         "focus": "legs",
-        "thisWeek": 0,
+        "thisWeek": 12,
         "lastWeek": 28
       },
       {
@@ -506,7 +506,7 @@
       },
       {
         "title": "Seated Leg Curl (Machine)",
-        "sessions": 28,
+        "sessions": 29,
         "best": {
           "kg": 77.5,
           "reps": 15
