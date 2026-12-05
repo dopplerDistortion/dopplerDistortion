@@ -344,18 +344,18 @@
     }
   ],
   "training": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-05",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 324,
-      "hours": 380,
-      "sets": 5775,
-      "tonnes": 3114,
+      "workouts": 325,
+      "hours": 381,
+      "sets": 5791,
+      "tonnes": 3140,
       "since": "2024-08"
     },
-    "thisYear": 219,
+    "thisYear": 220,
     "streakWeeks": 3,
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "weeks": [
       {
         "start": "2026-06-08",
@@ -459,7 +459,7 @@
       },
       {
         "start": "2026-11-30",
-        "workouts": 4
+        "workouts": 5
       }
     ],
     "focus": [
@@ -485,7 +485,7 @@
       },
       {
         "focus": "legs",
-        "thisWeek": 12,
+        "thisWeek": 28,
         "lastWeek": 28
       },
       {
@@ -497,12 +497,12 @@
     "lifts": [
       {
         "title": "Leg Extension (Machine)",
-        "sessions": 32,
+        "sessions": 33,
         "best": {
-          "kg": 57.5,
+          "kg": 60,
           "reps": 15
         },
-        "e1rm": 86.5
+        "e1rm": 90
       },
       {
         "title": "Seated Leg Curl (Machine)",
@@ -512,6 +512,15 @@
           "reps": 15
         },
         "e1rm": 116.5
+      },
+      {
+        "title": "Hip Adduction (Machine)",
+        "sessions": 28,
+        "best": {
+          "kg": 145,
+          "reps": 15
+        },
+        "e1rm": 217.5
       },
       {
         "title": "Seated Cable Row - V Grip (Cable)",
@@ -530,15 +539,6 @@
           "reps": 15
         },
         "e1rm": 91.5
-      },
-      {
-        "title": "Hip Adduction (Machine)",
-        "sessions": 27,
-        "best": {
-          "kg": 145,
-          "reps": 15
-        },
-        "e1rm": 217.5
       }
     ]
   }
