@@ -344,23 +344,19 @@
     }
   ],
   "training": {
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-07",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 325,
-      "hours": 381,
-      "sets": 5791,
-      "tonnes": 3140,
+      "workouts": 326,
+      "hours": 382,
+      "sets": 5807,
+      "tonnes": 3147,
       "since": "2024-08"
     },
-    "thisYear": 220,
-    "streakWeeks": 3,
-    "last": "2026-12-04",
+    "thisYear": 221,
+    "streakWeeks": 4,
+    "last": "2026-12-07",
     "weeks": [
-      {
-        "start": "2026-06-08",
-        "workouts": 5
-      },
       {
         "start": "2026-06-15",
         "workouts": 5
@@ -460,58 +456,53 @@
       {
         "start": "2026-11-30",
         "workouts": 5
+      },
+      {
+        "start": "2026-12-07",
+        "workouts": 1
       }
     ],
     "focus": [
       {
         "focus": "chest",
-        "thisWeek": 10,
+        "thisWeek": 6,
         "lastWeek": 10
       },
       {
         "focus": "shoulders",
-        "thisWeek": 10,
+        "thisWeek": 4,
         "lastWeek": 10
       },
       {
         "focus": "arms",
-        "thisWeek": 12,
+        "thisWeek": 4,
         "lastWeek": 12
       },
       {
         "focus": "core",
-        "thisWeek": 4,
+        "thisWeek": 2,
         "lastWeek": 4
       },
       {
         "focus": "legs",
-        "thisWeek": 28,
+        "thisWeek": 0,
         "lastWeek": 28
       },
       {
         "focus": "back",
-        "thisWeek": 14,
+        "thisWeek": 0,
         "lastWeek": 14
       }
     ],
     "lifts": [
       {
         "title": "Leg Extension (Machine)",
-        "sessions": 33,
+        "sessions": 32,
         "best": {
           "kg": 60,
           "reps": 15
         },
         "e1rm": 90
-      },
-      {
-        "title": "Seated Leg Curl (Machine)",
-        "sessions": 29,
-        "best": {
-          "kg": 77.5,
-          "reps": 15
-        },
-        "e1rm": 116.5
       },
       {
         "title": "Hip Adduction (Machine)",
@@ -523,15 +514,6 @@
         "e1rm": 217.5
       },
       {
-        "title": "Seated Cable Row - V Grip (Cable)",
-        "sessions": 28,
-        "best": {
-          "kg": 73,
-          "reps": 12
-        },
-        "e1rm": 102
-      },
-      {
         "title": "Lat Pulldown (Cable)",
         "sessions": 28,
         "best": {
@@ -539,6 +521,24 @@
           "reps": 15
         },
         "e1rm": 91.5
+      },
+      {
+        "title": "Seated Leg Curl (Machine)",
+        "sessions": 27,
+        "best": {
+          "kg": 77.5,
+          "reps": 15
+        },
+        "e1rm": 116.5
+      },
+      {
+        "title": "Chest Fly (Machine)",
+        "sessions": 27,
+        "best": {
+          "kg": 70,
+          "reps": 14
+        },
+        "e1rm": 102.5
       }
     ]
   }
