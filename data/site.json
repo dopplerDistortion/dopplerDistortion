@@ -344,18 +344,18 @@
     }
   ],
   "training": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-08",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 326,
-      "hours": 382,
-      "sets": 5807,
-      "tonnes": 3147,
+      "workouts": 327,
+      "hours": 383,
+      "sets": 5823,
+      "tonnes": 3156,
       "since": "2024-08"
     },
-    "thisYear": 221,
+    "thisYear": 222,
     "streakWeeks": 4,
-    "last": "2026-12-07",
+    "last": "2026-12-08",
     "weeks": [
       {
         "start": "2026-06-15",
@@ -459,7 +459,7 @@
       },
       {
         "start": "2026-12-07",
-        "workouts": 1
+        "workouts": 2
       }
     ],
     "focus": [
@@ -470,12 +470,12 @@
       },
       {
         "focus": "shoulders",
-        "thisWeek": 4,
+        "thisWeek": 6,
         "lastWeek": 10
       },
       {
         "focus": "arms",
-        "thisWeek": 4,
+        "thisWeek": 8,
         "lastWeek": 12
       },
       {
@@ -490,7 +490,7 @@
       },
       {
         "focus": "back",
-        "thisWeek": 0,
+        "thisWeek": 10,
         "lastWeek": 14
       }
     ],
@@ -505,6 +505,15 @@
         "e1rm": 90
       },
       {
+        "title": "Lat Pulldown (Cable)",
+        "sessions": 29,
+        "best": {
+          "kg": 61,
+          "reps": 15
+        },
+        "e1rm": 91.5
+      },
+      {
         "title": "Hip Adduction (Machine)",
         "sessions": 28,
         "best": {
@@ -514,13 +523,13 @@
         "e1rm": 217.5
       },
       {
-        "title": "Lat Pulldown (Cable)",
+        "title": "Seated Cable Row - V Grip (Cable)",
         "sessions": 28,
         "best": {
-          "kg": 61,
-          "reps": 15
+          "kg": 73,
+          "reps": 12
         },
-        "e1rm": 91.5
+        "e1rm": 102
       },
       {
         "title": "Seated Leg Curl (Machine)",
@@ -530,15 +539,6 @@
           "reps": 15
         },
         "e1rm": 116.5
-      },
-      {
-        "title": "Chest Fly (Machine)",
-        "sessions": 27,
-        "best": {
-          "kg": 70,
-          "reps": 14
-        },
-        "e1rm": 102.5
       }
     ]
   }
