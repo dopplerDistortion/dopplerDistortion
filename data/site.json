@@ -344,18 +344,18 @@
     }
   ],
   "training": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-10",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 327,
-      "hours": 383,
-      "sets": 5823,
-      "tonnes": 3156,
+      "workouts": 328,
+      "hours": 385,
+      "sets": 5837,
+      "tonnes": 3170,
       "since": "2024-08"
     },
-    "thisYear": 222,
+    "thisYear": 223,
     "streakWeeks": 4,
-    "last": "2026-12-08",
+    "last": "2026-12-10",
     "weeks": [
       {
         "start": "2026-06-15",
@@ -459,7 +459,7 @@
       },
       {
         "start": "2026-12-07",
-        "workouts": 2
+        "workouts": 3
       }
     ],
     "focus": [
@@ -480,12 +480,12 @@
       },
       {
         "focus": "core",
-        "thisWeek": 2,
+        "thisWeek": 4,
         "lastWeek": 4
       },
       {
         "focus": "legs",
-        "thisWeek": 0,
+        "thisWeek": 12,
         "lastWeek": 28
       },
       {
@@ -523,6 +523,15 @@
         "e1rm": 217.5
       },
       {
+        "title": "Seated Leg Curl (Machine)",
+        "sessions": 28,
+        "best": {
+          "kg": 77.5,
+          "reps": 15
+        },
+        "e1rm": 116.5
+      },
+      {
         "title": "Seated Cable Row - V Grip (Cable)",
         "sessions": 28,
         "best": {
@@ -530,15 +539,6 @@
           "reps": 12
         },
         "e1rm": 102
-      },
-      {
-        "title": "Seated Leg Curl (Machine)",
-        "sessions": 27,
-        "best": {
-          "kg": 77.5,
-          "reps": 15
-        },
-        "e1rm": 116.5
       }
     ]
   }
