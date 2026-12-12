@@ -344,18 +344,18 @@
     }
   ],
   "training": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 329,
-      "hours": 386,
-      "sets": 5853,
-      "tonnes": 3178,
+      "workouts": 330,
+      "hours": 388,
+      "sets": 5875,
+      "tonnes": 3205,
       "since": "2024-08"
     },
-    "thisYear": 224,
+    "thisYear": 225,
     "streakWeeks": 4,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "weeks": [
       {
         "start": "2026-06-15",
@@ -459,7 +459,7 @@
       },
       {
         "start": "2026-12-07",
-        "workouts": 4
+        "workouts": 5
       }
     ],
     "focus": [
@@ -475,7 +475,7 @@
       },
       {
         "focus": "arms",
-        "thisWeek": 12,
+        "thisWeek": 18,
         "lastWeek": 12
       },
       {
@@ -485,7 +485,7 @@
       },
       {
         "focus": "legs",
-        "thisWeek": 12,
+        "thisWeek": 28,
         "lastWeek": 28
       },
       {
@@ -497,12 +497,21 @@
     "lifts": [
       {
         "title": "Leg Extension (Machine)",
-        "sessions": 32,
+        "sessions": 33,
         "best": {
           "kg": 60,
           "reps": 15
         },
         "e1rm": 90
+      },
+      {
+        "title": "Hip Adduction (Machine)",
+        "sessions": 29,
+        "best": {
+          "kg": 145,
+          "reps": 15
+        },
+        "e1rm": 217.5
       },
       {
         "title": "Lat Pulldown (Cable)",
@@ -512,15 +521,6 @@
           "reps": 15
         },
         "e1rm": 91.5
-      },
-      {
-        "title": "Hip Adduction (Machine)",
-        "sessions": 28,
-        "best": {
-          "kg": 145,
-          "reps": 15
-        },
-        "e1rm": 217.5
       },
       {
         "title": "Seated Leg Curl (Machine)",
