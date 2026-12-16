@@ -347,15 +347,15 @@
     "asOf": "2026-12-16",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 332,
-      "hours": 390,
-      "sets": 5911,
-      "tonnes": 3223,
+      "workouts": 333,
+      "hours": 391,
+      "sets": 5931,
+      "tonnes": 3238,
       "since": "2024-08"
     },
-    "thisYear": 227,
+    "thisYear": 228,
     "streakWeeks": 5,
-    "last": "2026-12-15",
+    "last": "2026-12-16",
     "weeks": [
       {
         "start": "2026-06-22",
@@ -459,7 +459,7 @@
       },
       {
         "start": "2026-12-14",
-        "workouts": 2
+        "workouts": 3
       }
     ],
     "focus": [
@@ -475,17 +475,17 @@
       },
       {
         "focus": "arms",
-        "thisWeek": 12,
+        "thisWeek": 18,
         "lastWeek": 18
       },
       {
         "focus": "core",
-        "thisWeek": 2,
+        "thisWeek": 4,
         "lastWeek": 4
       },
       {
         "focus": "legs",
-        "thisWeek": 0,
+        "thisWeek": 12,
         "lastWeek": 28
       },
       {
