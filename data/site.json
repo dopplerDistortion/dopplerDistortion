@@ -344,18 +344,18 @@
     }
   ],
   "training": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "timeZone": "Europe/Zurich",
     "totals": {
-      "workouts": 333,
-      "hours": 391,
-      "sets": 5931,
-      "tonnes": 3238,
+      "workouts": 334,
+      "hours": 392,
+      "sets": 5947,
+      "tonnes": 3245,
       "since": "2024-08"
     },
-    "thisYear": 228,
+    "thisYear": 229,
     "streakWeeks": 5,
-    "last": "2026-12-16",
+    "last": "2026-12-17",
     "weeks": [
       {
         "start": "2026-06-22",
@@ -459,23 +459,23 @@
       },
       {
         "start": "2026-12-14",
-        "workouts": 3
+        "workouts": 4
       }
     ],
     "focus": [
       {
         "focus": "chest",
-        "thisWeek": 6,
+        "thisWeek": 10,
         "lastWeek": 10
       },
       {
         "focus": "shoulders",
-        "thisWeek": 6,
+        "thisWeek": 10,
         "lastWeek": 10
       },
       {
         "focus": "arms",
-        "thisWeek": 18,
+        "thisWeek": 22,
         "lastWeek": 18
       },
       {
@@ -490,7 +490,7 @@
       },
       {
         "focus": "back",
-        "thisWeek": 10,
+        "thisWeek": 14,
         "lastWeek": 14
       }
     ],
@@ -514,6 +514,15 @@
         "e1rm": 91.5
       },
       {
+        "title": "Lateral Raise (Dumbbell)",
+        "sessions": 30,
+        "best": {
+          "kg": 20,
+          "reps": 14
+        },
+        "e1rm": 29.5
+      },
+      {
         "title": "Hip Adduction (Machine)",
         "sessions": 29,
         "best": {
@@ -523,22 +532,13 @@
         "e1rm": 217.5
       },
       {
-        "title": "Lateral Raise (Dumbbell)",
+        "title": "Bicep Curl (Cable)",
         "sessions": 29,
         "best": {
-          "kg": 20,
-          "reps": 14
-        },
-        "e1rm": 29.5
-      },
-      {
-        "title": "Seated Cable Row - V Grip (Cable)",
-        "sessions": 28,
-        "best": {
-          "kg": 73,
+          "kg": 29,
           "reps": 12
         },
-        "e1rm": 102
+        "e1rm": 40.5
       }
     ]
   }
